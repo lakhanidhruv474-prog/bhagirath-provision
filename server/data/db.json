@@ -1,0 +1,928 @@
+{
+  "products": [
+    {
+      "id": "prod-1797957312078",
+      "nameEn": "Fortune Sugar",
+      "nameGu": "ખાંડ",
+      "category": "dairy",
+      "brand": "Bhagirath Select",
+      "badgeEn": "Fresh Stock",
+      "badgeGu": "તાજો સ્ટોક",
+      "descriptionEn": "Fresh store addition.",
+      "descriptionGu": "ઉત્તમ ગુણવત્તાવાળી દૈનિક વસ્તુ.",
+      "illustration": "dairy",
+      "imageUrl": "/uploads/item-1797957419260-1442ca89.png",
+      "variants": [
+        {
+          "label": "5 kg",
+          "price": 340,
+          "mrp": 360,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": "prod-1797860322379",
+      "nameEn": "Mung beans",
+      "nameGu": "મગ",
+      "category": "dal",
+      "brand": "Bhagirath Select",
+      "badgeEn": "Fresh Stock",
+      "badgeGu": "તાજો સ્ટોક",
+      "descriptionEn": "Fresh store addition.",
+      "descriptionGu": "ઉત્તમ ગુણવત્તાવાળી દૈનિક વસ્તુ.",
+      "illustration": "dal",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "250gram",
+          "price": 40,
+          "mrp": 50,
+          "stock": 30
+        },
+        {
+          "label": "500gram",
+          "price": 60,
+          "mrp": 65,
+          "stock": 20
+        },
+        {
+          "label": "1 kg",
+          "price": 120,
+          "mrp": 130,
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "id": "prod-sugar",
+      "nameEn": "Sugar",
+      "nameGu": "ખાંડ",
+      "category": "dairy",
+      "brand": "Bhagirath Select",
+      "badgeEn": "Fresh Stock",
+      "badgeGu": "તાજો સ્ટોક",
+      "descriptionEn": "Clean, crystal-white fine grain sugar for daily tea and sweets.",
+      "descriptionGu": "રોજિંદી ચા અને મીઠાઈ માટે શુદ્ધ અને દાણેદાર ખાંડ.",
+      "illustration": "dairy",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "1 kg",
+          "price": 60,
+          "mrp": 65,
+          "stock": 22
+        }
+      ]
+    },
+    {
+      "id": "prod-sharbati-atta",
+      "nameEn": "MP Sharbati Chakki Atta",
+      "nameGu": "એમ.પી. શરબતી ચક્કી આટો",
+      "category": "grains",
+      "brand": "Bhagirath Mill Fresh",
+      "badgeEn": "Bestseller",
+      "badgeGu": "લોકપ્રિય",
+      "descriptionEn": "Stone-ground whole wheat flour for soft rotis all day.",
+      "descriptionGu": "આખો દિવસ નરમ રોટલી માટે તાજો દળેલો શરબતી ઘઉંનો લોટ.",
+      "illustration": "atta",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "5 kg",
+          "price": 245,
+          "mrp": 280,
+          "stock": 27
+        },
+        {
+          "label": "10 kg",
+          "price": 470,
+          "mrp": 540,
+          "stock": 22
+        }
+      ]
+    },
+    {
+      "id": "prod-toor-dal",
+      "nameEn": "Unpolished Desi Toor Dal",
+      "nameGu": "દેશી અનપોલિશ્ડ તુવેર દાળ",
+      "category": "dal",
+      "brand": "Gujarat Farm Harvest",
+      "badgeEn": "Farm Fresh",
+      "badgeGu": "તાજી ઉપજ",
+      "descriptionEn": "Naturally aged, zero oil or chemical polish, cooks evenly.",
+      "descriptionGu": "કોઈ પણ તેલ કે કેમિકલ પોલિશ વગરની શુદ્ધ દેશી તુવેર દાળ.",
+      "illustration": "dal",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "1 kg",
+          "price": 168,
+          "mrp": 195,
+          "stock": 40
+        },
+        {
+          "label": "2 kg",
+          "price": 325,
+          "mrp": 380,
+          "stock": 28
+        },
+        {
+          "label": "5 kg",
+          "price": 790,
+          "mrp": 920,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "id": "prod-basmati-rice",
+      "nameEn": "Royal Aged Basmati Rice",
+      "nameGu": "રોયલ જૂના બાસમતી ચોખા",
+      "category": "grains",
+      "brand": "Dawat Heritage",
+      "badgeEn": "2 Yr Aged",
+      "badgeGu": "૨ વર્ષ જૂના",
+      "descriptionEn": "Extra-long aromatic grains ideal for pulao and biryani.",
+      "descriptionGu": "પુલાવ અને બિરયાની માટે લાંબા અને સુગંધિત બાસમતી દાણા.",
+      "illustration": "rice",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "1 kg",
+          "price": 145,
+          "mrp": 175,
+          "stock": 36
+        },
+        {
+          "label": "5 kg",
+          "price": 685,
+          "mrp": 825,
+          "stock": 18
+        }
+      ]
+    },
+    {
+      "id": "prod-moong-dal",
+      "nameEn": "Yellow Moong Dal Split",
+      "nameGu": "પીળી મગની મોગર દાળ",
+      "category": "dal",
+      "brand": "Bhagirath Select",
+      "badgeEn": "Light & Pure",
+      "badgeGu": "શુદ્ધ અને હલકી",
+      "descriptionEn": "Easy-to-digest protein-rich split yellow moong for khichdi & dal.",
+      "descriptionGu": "ખીચડી અને દાળ માટે પચવામાં હલકી અને પૌષ્ટિક મગની દાળ.",
+      "illustration": "dal",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "500 g",
+          "price": 72,
+          "mrp": 85,
+          "stock": 47
+        },
+        {
+          "label": "1 kg",
+          "price": 138,
+          "mrp": 165,
+          "stock": 32
+        }
+      ]
+    },
+    {
+      "id": "prod-haldi",
+      "nameEn": "Salem Turmeric (Haldi) Powder",
+      "nameGu": "સેલમ હળદર પાવડર",
+      "category": "masala",
+      "brand": "Vasant Masala",
+      "badgeEn": "High Curcumin",
+      "badgeGu": "શુદ્ધ રંગ",
+      "descriptionEn": "Vibrant natural colour and earthy immunity-boosting aroma.",
+      "descriptionGu": "કુદરતી પીળો રંગ અને સુગંધ ધરાવતો શુદ્ધ હળદર પાવડર.",
+      "illustration": "spices",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "200 g",
+          "price": 68,
+          "mrp": 82,
+          "stock": 54
+        },
+        {
+          "label": "500 g",
+          "price": 158,
+          "mrp": 190,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": "prod-kashmiri-mirch",
+      "nameEn": "Kashmiri Red Chilli Powder",
+      "nameGu": "કાશ્મીરી લાલ મરચું પાવડર",
+      "category": "masala",
+      "brand": "Vasant Masala",
+      "badgeEn": "Rich Red",
+      "badgeGu": "ચટાકેદાર",
+      "descriptionEn": "Bright crimson colour with mild, balanced heat for daily sabzi.",
+      "descriptionGu": "શાક અને દાળમાં સરસ લાલ રંગ અને માફકસર તીખાશ માટે.",
+      "illustration": "spices",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "200 g",
+          "price": 112,
+          "mrp": 135,
+          "stock": 41
+        },
+        {
+          "label": "500 g",
+          "price": 265,
+          "mrp": 310,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "id": "prod-dhana-jeera",
+      "nameEn": "Roasted Dhana Jeera Powder",
+      "nameGu": "શેકેલું ધાણાજીરું પાવડર",
+      "category": "masala",
+      "brand": "Bhagirath Mill Fresh",
+      "badgeEn": "Fresh Ground",
+      "badgeGu": "તાજું દળેલું",
+      "descriptionEn": "60:40 blend of roasted coriander and Unjha cumin seeds.",
+      "descriptionGu": "ઊંઝાના જીરા અને શેકેલા ધાણાનું સુગંધિત મિશ્રણ.",
+      "illustration": "masala",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "200 g",
+          "price": 78,
+          "mrp": 95,
+          "stock": 48
+        },
+        {
+          "label": "500 g",
+          "price": 182,
+          "mrp": 220,
+          "stock": 27
+        }
+      ]
+    },
+    {
+      "id": "prod-assam-tea",
+      "nameEn": "Kadak Assam CTC Leaf Tea",
+      "nameGu": "કડક આસામ CTC ચાની પત્તી",
+      "category": "dairy",
+      "brand": "Wagh Bakri Heritage",
+      "badgeEn": "Morning Must",
+      "badgeGu": "સવારની પસંદ",
+      "descriptionEn": "Strong, malty brew with rich golden colour for Gujarati chai.",
+      "descriptionGu": "કડક અને સુગંધિત મસાલા ચા માટે ઉત્તમ આસામ ચાની પત્તી.",
+      "illustration": "tea",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "250 g",
+          "price": 148,
+          "mrp": 170,
+          "stock": 46
+        },
+        {
+          "label": "500 g",
+          "price": 285,
+          "mrp": 330,
+          "stock": 34
+        },
+        {
+          "label": "1 kg",
+          "price": 545,
+          "mrp": 630,
+          "stock": 19
+        }
+      ]
+    },
+    {
+      "id": "prod-khakhra",
+      "nameEn": "Hand-Roasted Methi Masala Khakhra",
+      "nameGu": "હાથથી શેકેલા મેથી મસાલા ખાખરા",
+      "category": "snacks",
+      "brand": "Kathiyawad Gruh Udhyog",
+      "badgeEn": "Vacuum Pack",
+      "badgeGu": "વેક્યુમ પેક",
+      "descriptionEn": "Crisp whole-wheat methi khakhra packed fresh in airtight pouch.",
+      "descriptionGu": "શુદ્ધ સામગ્રીથી બનાવેલા ક્રિસ્પી મેથી મસાલા ખાખરા.",
+      "illustration": "snacks",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "200 g",
+          "price": 75,
+          "mrp": 90,
+          "stock": 44
+        },
+        {
+          "label": "500 g",
+          "price": 175,
+          "mrp": 210,
+          "stock": 26
+        }
+      ]
+    },
+    {
+      "id": "prod-almonds",
+      "nameEn": "California Premium Badam (Almonds)",
+      "nameGu": "કેલિફોર્નિયા પ્રીમિયમ બદામ",
+      "category": "dryfruits",
+      "brand": "NutriBite",
+      "badgeEn": "Crunchy Grade A",
+      "badgeGu": "ગ્રેડ-A બદામ",
+      "descriptionEn": "Whole sweet crunchy almonds packed fresh in airtight pouch.",
+      "descriptionGu": "રોજિંદા પોષણ માટે તાજી અને મીઠી કેલિફોર્નિયા બદામ.",
+      "illustration": "dryfruits",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "250 g",
+          "price": 235,
+          "mrp": 280,
+          "stock": 34
+        },
+        {
+          "label": "500 g",
+          "price": 455,
+          "mrp": 540,
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "id": "prod-garam-masala",
+      "nameEn": "Shahi Garam Masala Blend",
+      "nameGu": "શાહી ગરમ મસાલા પાવડર",
+      "category": "masala",
+      "brand": "Vasant Masala",
+      "badgeEn": "Aromatic",
+      "badgeGu": "સુગંધિત",
+      "descriptionEn": "Slow-roasted whole spice blend for rich dal, sabzi, and farsan.",
+      "descriptionGu": "દાળ, શાક અને ફરસાણમાં અનોખા સ્વાદ માટે શુદ્ધ ગરમ મસાલો.",
+      "illustration": "masala",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "100 g",
+          "price": 65,
+          "mrp": 78,
+          "stock": 40
+        },
+        {
+          "label": "200 g",
+          "price": 124,
+          "mrp": 148,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "prod-salt",
+      "nameEn": "Iodised Pure Table Salt",
+      "nameGu": "શુદ્ધ આયોડાઇઝ્ડ મીઠું",
+      "category": "daily",
+      "brand": "Tata Salt",
+      "badgeEn": "Daily Essential",
+      "badgeGu": "દૈનિક જરૂરિયાત",
+      "descriptionEn": "Vacuum evaporated pure iodised salt for everyday cooking.",
+      "descriptionGu": "રોજિંદી રસોઈ માટે શુદ્ધ અને આયોડાઇઝ્ડ મીઠું.",
+      "illustration": "daily",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "1 kg",
+          "price": 28,
+          "mrp": 30,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "id": "prod-poha",
+      "nameEn": "Thick Indori Poha",
+      "nameGu": "જાડા ઇન્દોરી પૌંઆ",
+      "category": "daily",
+      "brand": "Bhagirath Select",
+      "badgeEn": "Breakfast Pick",
+      "badgeGu": "સવારનો નાસ્તો",
+      "descriptionEn": "Clean, fluffy flattened rice flakes for quick morning poha.",
+      "descriptionGu": "ઝડપી અને સ્વાદિષ્ટ બટાકા પૌંઆ માટે સાફ ઇન્દોરી પૌંઆ.",
+      "illustration": "daily",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "500 g",
+          "price": 42,
+          "mrp": 50,
+          "stock": 45
+        },
+        {
+          "label": "1 kg",
+          "price": 80,
+          "mrp": 95,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": "prod-kitchen-king",
+      "nameEn": "Everest Kitchen King Masala",
+      "nameGu": "એવરેસ્ટ કિચન કિંગ મસાલો",
+      "category": "kitchen_masala",
+      "brand": "Everest Spices",
+      "badgeEn": "Chef Choice",
+      "badgeGu": "રસોઈની શાન",
+      "descriptionEn": "All-purpose aromatic curry masala for everyday vegetables & paneer.",
+      "descriptionGu": "રોજિંદા શાક અને પનીરની વાનગીઓ માટે સુગંધિત કિચન કિંગ મસાલો.",
+      "illustration": "kitchen_masala",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "100 g",
+          "price": 86,
+          "mrp": 98,
+          "stock": 45
+        },
+        {
+          "label": "200 g",
+          "price": 165,
+          "mrp": 188,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "prod-kolhapuri-jaggery",
+      "nameEn": "Desi Kolhapuri Jaggery",
+      "nameGu": "દેશી કોલ્હાપુરી ગોળ",
+      "category": "jaggery",
+      "brand": "Bhagirath Select",
+      "badgeEn": "Chemical Free",
+      "badgeGu": "શુદ્ધ દેશી",
+      "descriptionEn": "Natural chemical-free golden jaggery rich in iron and sweetness.",
+      "descriptionGu": "કોઈ પણ કેમિકલ વગરનો શુદ્ધ, કુદરતી મીઠાશવાળો દેશી ગોળ.",
+      "illustration": "jaggery",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "1 kg",
+          "price": 75,
+          "mrp": 90,
+          "stock": 40
+        },
+        {
+          "label": "2 kg",
+          "price": 145,
+          "mrp": 175,
+          "stock": 22
+        }
+      ]
+    },
+    {
+      "id": "prod-gir-ghee",
+      "nameEn": "Pure A2 Gir Cow Bilona Ghee",
+      "nameGu": "શુદ્ધ ગીર ગાયનું બિલોના ઘી",
+      "category": "ghee",
+      "brand": "Gokul Dairy Craft",
+      "badgeEn": "A2 Bilona",
+      "badgeGu": "A2 બિલોના",
+      "descriptionEn": "Traditional curd-churned golden granular ghee with rich aroma.",
+      "descriptionGu": "દહીં વલોવીને બનાવેલું દાણેદાર અને સુગંધિત શુદ્ધ ગીર ગાયનું ઘી.",
+      "illustration": "ghee",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "500 ml",
+          "price": 690,
+          "mrp": 799,
+          "stock": 20
+        },
+        {
+          "label": "1 L",
+          "price": 1340,
+          "mrp": 1550,
+          "stock": 14
+        }
+      ]
+    },
+    {
+      "id": "prod-colgate-paste",
+      "nameEn": "Colgate Strong Teeth Toothpaste",
+      "nameGu": "કોલગેટ સ્ટ્રોંગ ટીથ ટૂથપેસ્ટ",
+      "category": "toothpaste",
+      "brand": "Colgate",
+      "badgeEn": "Mint Fresh",
+      "badgeGu": "તાજગીભર્યું",
+      "descriptionEn": "Amino Shakti formula for strong teeth and fresh morning breath.",
+      "descriptionGu": "મજબૂત દાંત અને તાજગી માટે ઉત્તમ ટૂથપેસ્ટ.",
+      "illustration": "toothpaste",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "100 g",
+          "price": 58,
+          "mrp": 65,
+          "stock": 50
+        },
+        {
+          "label": "200 g",
+          "price": 110,
+          "mrp": 125,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": "prod-detergent",
+      "nameEn": "Surf Excel Matic Detergent Powder",
+      "nameGu": "સર્ફ એક્સેલ ડિટર્જન્ટ પાવડર",
+      "category": "soap_powder_liquid",
+      "brand": "Surf Excel Matic",
+      "badgeEn": "Value Pack",
+      "badgeGu": "વેલ્યુ પેક",
+      "descriptionEn": "Tough stain removal with colour protection and fresh scent.",
+      "descriptionGu": "કપડાંના રંગની જાળવણી સાથે મુશ્કેલ ડાઘ દૂર કરે.",
+      "illustration": "soap_powder_liquid",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "1 kg",
+          "price": 215,
+          "mrp": 245,
+          "stock": 32
+        },
+        {
+          "label": "2 kg",
+          "price": 410,
+          "mrp": 475,
+          "stock": 18
+        }
+      ]
+    },
+    {
+      "id": "prod-dishwash",
+      "nameEn": "Vim Lemon Dishwash Liquid Gel",
+      "nameGu": "વિમ લેમન ડીશવોશ લિક્વિડ જેલ",
+      "category": "soap_powder_liquid",
+      "brand": "Vim Fresh",
+      "badgeEn": "Grease Cut",
+      "badgeGu": "ચમકતા વાસણ",
+      "descriptionEn": "Cuts tough ghee and oil grease with one spoonful.",
+      "descriptionGu": "તેલ અને ઘીની ચીકાશ મિનિટોમાં દૂર કરતી લીંબુની શક્તિ.",
+      "illustration": "soap_powder_liquid",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "500 ml",
+          "price": 112,
+          "mrp": 129,
+          "stock": 40
+        },
+        {
+          "label": "1 L Refill",
+          "price": 199,
+          "mrp": 235,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "id": "prod-dettol-soap",
+      "nameEn": "Dettol Original Bathing Soap",
+      "nameGu": "ડેટોલ ઓરિજિનલ નહાવાનો સાબુ",
+      "category": "bath_shampoo",
+      "brand": "Dettol",
+      "badgeEn": "Germ Protection",
+      "badgeGu": "જંતુ રક્ષણ",
+      "descriptionEn": "Trusted daily germ protection with refreshing pine fragrance.",
+      "descriptionGu": "તાજગીભરી સુગંધ અને રોજિંદા જંતુ રક્ષણ માટે વિશ્વાસપાત્ર સાબુ.",
+      "illustration": "bath_shampoo",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "Pack of 4 (125g)",
+          "price": 155,
+          "mrp": 175,
+          "stock": 36
+        },
+        {
+          "label": "Single (125g)",
+          "price": 42,
+          "mrp": 45,
+          "stock": 60
+        }
+      ]
+    },
+    {
+      "id": "prod-clinic-shampoo",
+      "nameEn": "Clinic Plus Strong & Long Shampoo",
+      "nameGu": "ક્લિનિક પ્લસ શેમ્પૂ",
+      "category": "bath_shampoo",
+      "brand": "Clinic Plus",
+      "badgeEn": "Milk Protein",
+      "badgeGu": "મજબૂત વાળ",
+      "descriptionEn": "Nourishing daily shampoo for strong, healthy and shiny hair.",
+      "descriptionGu": "મજબૂત, સ્વસ્થ અને ચમકદાર વાળ માટે ઉત્તમ શેમ્પૂ.",
+      "illustration": "bath_shampoo",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "175 ml",
+          "price": 105,
+          "mrp": 120,
+          "stock": 35
+        },
+        {
+          "label": "340 ml",
+          "price": 195,
+          "mrp": 225,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "prod-besan",
+      "nameEn": "Chana Besan (Gram Flour)",
+      "nameGu": "શુદ્ધ ચણાનો લોટ (બેસન)",
+      "category": "popular",
+      "brand": "Bhagirath Mill Fresh",
+      "badgeEn": "Customer Choice",
+      "badgeGu": "લોકપ્રિય",
+      "descriptionEn": "Fine aromatic chana dal besan ideal for bhajiya, dhokla, and kadhi.",
+      "descriptionGu": "ભજીયા, ઢોકળા અને કઢી માટે તાજો અને સુગંધિત ચણાનો લોટ.",
+      "illustration": "popular",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "500 g",
+          "price": 58,
+          "mrp": 68,
+          "stock": 45
+        },
+        {
+          "label": "1 kg",
+          "price": 112,
+          "mrp": 130,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": "prod-parle-g",
+      "nameEn": "Parle-G Gold Biscuits Family Pack",
+      "nameGu": "પાર્લે-જી ગોલ્ડ બિસ્કિટ ફેમિલી પેક",
+      "category": "popular",
+      "brand": "Parle",
+      "badgeEn": "All-Time Hit",
+      "badgeGu": "સૌની પસંદ",
+      "descriptionEn": "Crisp, wholesome glucose biscuits loved with morning and evening chai.",
+      "descriptionGu": "સવાર-સાંજની ચા સાથે સૌને ભાવતા ક્રિસ્પી પાર્લે-જી બિસ્કિટ.",
+      "illustration": "popular",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "400 g",
+          "price": 55,
+          "mrp": 60,
+          "stock": 50
+        },
+        {
+          "label": "800 g",
+          "price": 102,
+          "mrp": 115,
+          "stock": 28
+        }
+      ]
+    },
+    {
+      "id": "prod-unjha-jeera",
+      "nameEn": "Unjha Whole Cumin Seeds (Jeera)",
+      "nameGu": "ઊંઝાનું આખું જીરું",
+      "category": "whole_spices",
+      "brand": "Bhagirath Select",
+      "badgeEn": "Unjha Bold",
+      "badgeGu": "શુદ્ધ ઊંઝા",
+      "descriptionEn": "Machine-cleaned aromatic Unjha cumin seeds for daily tadka.",
+      "descriptionGu": "દાળ અને શાકના વઘાર માટે સાફ અને સુગંધિત ઊંઝાનું આખું જીરું.",
+      "illustration": "whole_spices",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "200 g",
+          "price": 98,
+          "mrp": 115,
+          "stock": 45
+        },
+        {
+          "label": "500 g",
+          "price": 230,
+          "mrp": 270,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "prod-whole-black-pepper",
+      "nameEn": "Whole Black Pepper (Mari)",
+      "nameGu": "આખા કાળા મરી",
+      "category": "whole_spices",
+      "brand": "Bhagirath Select",
+      "badgeEn": "Bold Grade",
+      "badgeGu": "તીખા અને મોટા દાણા",
+      "descriptionEn": "Naturally sun-dried pungent black peppercorns for masala & kadha.",
+      "descriptionGu": "મસાલા, ચા અને ઉકાળા માટે કુદરતી રીતે સુકવેલા આખા કાળા મરી.",
+      "illustration": "whole_spices",
+      "imageUrl": "",
+      "variants": [
+        {
+          "label": "100 g",
+          "price": 95,
+          "mrp": 112,
+          "stock": 40
+        },
+        {
+          "label": "250 g",
+          "price": 225,
+          "mrp": 265,
+          "stock": 20
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1046",
+      "userId": "user-dhruv",
+      "username": "dhruv",
+      "customerName": "Dhruv Lakhani",
+      "phone": "9426281439",
+      "address": "Surat",
+      "slot": "",
+      "paymentMethod": "COD",
+      "couponCode": "",
+      "items": [
+        {
+          "productId": "prod-sharbati-atta",
+          "nameEn": "MP Sharbati Chakki Atta",
+          "nameGu": "એમ.પી. શરબતી ચક્કી આટો",
+          "variant": "5 kg",
+          "price": 245,
+          "qty": 1
+        },
+        {
+          "productId": "prod-toor-dal",
+          "nameEn": "Unpolished Desi Toor Dal",
+          "nameGu": "દેશી અનપોલિશ્ડ તુવેર દાળ",
+          "variant": "1 kg",
+          "price": 168,
+          "qty": 1
+        },
+        {
+          "productId": "prod-basmati-rice",
+          "nameEn": "Royal Aged Basmati Rice",
+          "nameGu": "રોયલ જૂના બાસમતી ચોખા",
+          "variant": "1 kg",
+          "price": 145,
+          "qty": 1
+        },
+        {
+          "productId": "prod-almonds",
+          "nameEn": "California Premium Badam (Almonds)",
+          "nameGu": "કેલિફોર્નિયા પ્રીમિયમ બદામ",
+          "variant": "250 g",
+          "price": 235,
+          "qty": 1
+        },
+        {
+          "productId": "prod-detergent",
+          "nameEn": "Matic Front & Top Load Detergent",
+          "nameGu": "વોશિંગ મશીન ડિટર્જન્ટ પાવડર",
+          "variant": "1 kg",
+          "price": 215,
+          "qty": 1
+        }
+      ],
+      "subtotal": 1008,
+      "discount": 0,
+      "deliveryFee": 0,
+      "total": 1008,
+      "status": "packed",
+      "createdAt": "2026-12-21T12:58:06.421Z"
+    },
+    {
+      "id": "ORD-1045",
+      "userId": "user-1797757637634",
+      "username": "lakhani",
+      "customerName": "Lakhani",
+      "phone": "9426281439",
+      "address": "police station road",
+      "slot": "",
+      "paymentMethod": "COD",
+      "couponCode": "",
+      "items": [
+        {
+          "productId": "prod-toor-dal",
+          "nameEn": "Unpolished Desi Toor Dal",
+          "nameGu": "દેશી અનપોલિશ્ડ તુવેર દાળ",
+          "variant": "1 kg",
+          "price": 168,
+          "qty": 1
+        },
+        {
+          "productId": "prod-sharbati-atta",
+          "nameEn": "MP Sharbati Chakki Atta",
+          "nameGu": "એમ.પી. શરબતી ચક્કી આટો",
+          "variant": "5 kg",
+          "price": 245,
+          "qty": 1
+        },
+        {
+          "productId": "prod-sugar",
+          "nameEn": "Sugar",
+          "nameGu": "ખાંડ",
+          "variant": "1 kg",
+          "price": 58,
+          "qty": 1
+        },
+        {
+          "productId": "prod-moong-dal",
+          "nameEn": "Yellow Moong Dal Split",
+          "nameGu": "પીળી મગની મોગર દાળ",
+          "variant": "500 g",
+          "price": 72,
+          "qty": 1
+        },
+        {
+          "productId": "prod-haldi",
+          "nameEn": "Salem Turmeric (Haldi) Powder",
+          "nameGu": "સેલમ હળદર પાવડર",
+          "variant": "200 g",
+          "price": 68,
+          "qty": 1
+        },
+        {
+          "productId": "prod-almonds",
+          "nameEn": "California Premium Badam (Almonds)",
+          "nameGu": "કેલિફોર્નિયા પ્રીમિયમ બદામ",
+          "variant": "250 g",
+          "price": 235,
+          "qty": 1
+        }
+      ],
+      "subtotal": 846,
+      "discount": 0,
+      "deliveryFee": 0,
+      "total": 846,
+      "status": "pending",
+      "createdAt": "2026-12-20T09:14:33.754Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "username": "admin",
+      "fullName": "Bhagirath Store Owner",
+      "phone": "9426281439",
+      "role": "admin",
+      "passwordHash": "ec7bbfd2f9bf74a4be8a92375216f971:4668a538af8ee0ca46d102dbdec55d8616aa9690743c1915f4994d8fb80ceab318e59164ee16a3c84dcaabb4f984393afe0cfb0ff660ad4259d19767cb3aec5c",
+      "createdAt": "2026-12-17T12:47:21.945Z"
+    },
+    {
+      "id": "user-demo",
+      "username": "demo",
+      "fullName": "Kiranbhai Patel",
+      "phone": "9825012345",
+      "role": "customer",
+      "passwordHash": "01c987d3120f348524c44832e763a26c:33487c2bb6c4eeec4ec92a32b41ce4055d2b2680673789661fae68aeff81cb60d5a34261923fd4d41ce48e04d4d58e3a0561b3375db042a5298c8b2c2237e7a5",
+      "createdAt": "2026-12-17T12:47:21.988Z"
+    },
+    {
+      "id": "user-dhruv",
+      "username": "dhruv",
+      "fullName": "Dhruv Lakhani",
+      "phone": "9426281439",
+      "role": "customer",
+      "passwordHash": "80ab60f6a1e7fafff06f4b9a8d4b7d01:7e153d6c95a4ffda5d30718b8f629de663e0218bca4a151ac9b73dab228b0a7c8a7f5addafc92c450a3faf29d11a0778b6cf90714340bb759440cbb818eaa96f",
+      "createdAt": "2026-12-17T12:47:22.036Z"
+    },
+    {
+      "id": "user-1797757637634",
+      "username": "lakhani",
+      "fullName": "Lakhani",
+      "phone": "",
+      "role": "customer",
+      "passwordHash": "86f1c405467c1d4574a99ba7490d5615:f87fc28d0ba08ef2964d39686a405931a06dd8937bc6b1548301949804eff9577ee41675d40f8b24bc9a20335ce6b3fa0d45acd34472bb8d2be4b8afcada1ef0",
+      "createdAt": "2026-12-20T09:07:17.666Z"
+    }
+  ],
+  "authSecret": "49b8e94d610b40f834148699dce476300065eb151fa6ae0971908e17add222cb",
+  "nextOrderNum": 1051
+}
